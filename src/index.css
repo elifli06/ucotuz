@@ -1,0 +1,31 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+/* Tailwind CSS temel stilleri */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Özel stiller */
+@layer base {
+  body {
+    @apply font-poppins;
+  }
+}
+
+/* Özel bileşen stilleri */
+@layer components {
+  /* Header stilleri */
+  .header-nav {
+    @apply bg-white shadow-md;
+  }
+  
+  /* Button stilleri */
+  .btn-primary {
+    @apply px-4 py-2 bg-blue-600 text-white rounded-md hover:bg-blue-700 transition-colors;
+  }
+  
+  /* Card stilleri */
+  .product-card {
+    @apply bg-white rounded-lg shadow-md p-4 hover:shadow-lg transition-shadow;
+  }
+}
